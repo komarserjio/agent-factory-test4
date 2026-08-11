@@ -15,7 +15,7 @@ const server = createServer((request, response) => {
       ? {
           message: "Hello, world!",
           timestamp: new Date().toISOString(),
-          randomNumber: Math.floor(Math.random() * 100) + 1,
+          randomNumber: Math.floor(Math.random() * 1000) + 1,
         }
       : { message: "Not found" },
   );
