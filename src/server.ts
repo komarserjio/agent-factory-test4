@@ -12,7 +12,11 @@ const server = createServer((request, response) => {
   const statusCode = isWelcomeRequest ? 200 : 404;
   const body = JSON.stringify(
     isWelcomeRequest
-      ? { message: "Hello, world!", timestamp: new Date().toISOString() }
+      ? {
+          message: "Hello, world!",
+          timestamp: new Date().toISOString(),
+          randomNumber: Math.floor(Math.random() * 100) + 1,
+        }
       : { message: "Not found" },
   );
 
